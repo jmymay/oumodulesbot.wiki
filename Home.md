@@ -3,10 +3,6 @@
 ## Example SPARQL queries for new features
 
 ### Courses for given Qualification
-<table><tbody>
-<tr><th>SPARQL</th><th>Example results<br/>(screenshot from <a href="https://data.open.ac.uk/query">https://data.open.ac.uk/query</a>)</th></tr>
-<tr><td></td><td></td>  <!-- "fixes" the row bacgkround being the same as code block background -->
-<tr><td>
 
 ```sparql
 PREFIX aiiso: <http://purl.org/vocab/aiiso/schema#>
@@ -34,11 +30,7 @@ WHERE {
 LIMIT 20
 ```
 
-</td>
-<td>
+#### Example results
+(screenshot from https://data.open.ac.uk/query)
 
 ![Example results table](https://github.com/jkozera/oumodulesbot/blob/wiki-pics/example-sparql-courses-for-qualification.png)
-
-</td></tr></tbody></table>
-
-
